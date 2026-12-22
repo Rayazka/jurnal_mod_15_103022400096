@@ -1,0 +1,5 @@
+# Local environment files (keep shareable examples)
+.env
+.env.*
+!.env.example
+GROQ_API_KEY=*
